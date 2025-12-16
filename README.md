@@ -5,4 +5,4 @@
 ## What's inside?
 
 One file (`index.js`) packed with helper functions covering:
-rest and spread operators, ...
+rest and spread operators
